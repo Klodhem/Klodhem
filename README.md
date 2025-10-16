@@ -1,16 +1,14 @@
-## Hi there 👋
+## 📌 Привет! Я Артём, Java-разработчик
 
-<!--
-**Klodhem/Klodhem** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 Мой стек технологий
+- **Языки:** Java SE
+- **Фреймворки:** Spring Framework (MVC, Security, Data, Boot), Hibernate ORM
+- **Базы данных:** PostgreSQL, SQL, Liquibase, Redis
+- **Микросервисная архитектура:** gRPC, Apache Kafka
+- **DevOps:** Docker, Docker Compose
+- **Тестирование:** Postman, JUnit, Mockito
+- **Сборка:** Maven, Gradle
+- **Дополнительно:** Protobuf
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📫 Контакты
+- Telegram: [@WilmerKH](https://t.me/WilmerKH)
